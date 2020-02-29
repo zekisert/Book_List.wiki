@@ -13,5 +13,7 @@ Index sayfamıza giderek ISBN alanımız için gerekli düzenlemeleri yapıyoruz
 
 Create sayfamıza giderek tasarım ve gerekli validation işlemlerini yapalım. Bu işlemler ilgili sayfada olarak projemizde paylaşıldı.
 
+Scriptlerimizi Create page kısmına almamız gerekmektedir.
+
 
 
