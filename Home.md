@@ -15,5 +15,9 @@ Create sayfamıza giderek tasarım ve gerekli validation işlemlerini yapalım. 
 
 Scriptlerimizi Create page kısmına almamız gerekmektedir.
 
+index sayfasıdaki edit butonuna bağlantı veriyoruz.
+Edit razorpage oluşturuyoruz.
+Edit model işlemlerimizi yapıyoruz.
 
+Edit UI sayfa tasarımımızı gerçekleştiriyoruz. Create sayfa html kodlarımızı yapıştırıyoruz. Input value=Update işlemini yapıyoruz.
 
